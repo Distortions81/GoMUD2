@@ -37,7 +37,7 @@ func errLog(format string, args ...any) {
 	file := path.Base(filePath)
 	data := fmt.Sprintf(format, args...)
 	buf := fmt.Sprintf("%v:%v: %v", file, line, data)
-	doLog(elog, buf)
+	doLog(elog, "%s", buf)
 }
 
 // Log errors, sprintf format
@@ -46,7 +46,7 @@ func critLog(format string, args ...any) {
 	file := path.Base(filePath)
 	data := fmt.Sprintf(format, args...)
 	buf := fmt.Sprintf("%v:%v: %v", file, line, data)
-	doLog(elog, buf)
+	doLog(elog, "%s", buf)
 
 	for _, target := range charList {
 		if target.Level >= LEVEL_IMPLEMENTER {

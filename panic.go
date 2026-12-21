@@ -32,6 +32,6 @@ func reportPanic(desc *descData, format string, args ...interface{}) {
 
 		panicLogFile := fmt.Sprintf("%v/%v/%v-%v", DATA_DIR, PANIC_DIR, now, panicLogName)
 		os.WriteFile(panicLogFile, []byte(buf), 0660)
-		critLog(buf)
+		critLog("%s", buf)
 	}
 }

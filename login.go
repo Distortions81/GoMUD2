@@ -494,7 +494,7 @@ func gNewLogin(desc *descData, input string) {
 			buf = buf + fmt.Sprintf("%v%v"+NEWLINE, input, rand.Intn(999))
 		}
 		buf = buf + NEWLINE + "Sorry, that login name is already in use." + NEWLINE + "Please pick another one!"
-		desc.send(buf)
+		desc.send("%s", buf)
 		return
 	}
 

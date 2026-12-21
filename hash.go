@@ -219,7 +219,7 @@ func hashGenComplete(item *hashData) {
 	//Save account
 	if !item.desc.account.saveAccount() {
 		//Save failure
-		item.desc.send(warnBuf)
+		item.desc.send("%s", warnBuf)
 		item.desc.sendln("Unable to save account!")
 		critLog("#%v unable to save account!", item.id)
 		item.desc.kill()

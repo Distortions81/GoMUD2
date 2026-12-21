@@ -16,7 +16,7 @@ func cmdCrazyTalk(player *characterData, input string) {
 	numArgs := len(args)
 
 	if numArgs < 2 {
-		player.sendWW(fontListText)
+		player.sendWW("%s", fontListText)
 		player.send("What font?")
 		return
 	}

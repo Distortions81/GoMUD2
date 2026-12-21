@@ -158,7 +158,7 @@ func (player *characterData) listCommands(input string) {
 		buf = buf + ch.cmd
 		count++
 	}
-	player.sendWW(buf)
+	player.sendWW("%s", buf)
 }
 
 func updateOLCHere(player *characterData) {

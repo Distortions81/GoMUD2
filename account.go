@@ -375,6 +375,6 @@ func alreadyPlayingWarnVictim(target *characterData) {
 }
 
 func alreadyPlayingWarnPlayer(desc *descData) {
-	desc.send(textFiles["warn"])
+	desc.send("%s", textFiles["warn"])
 	desc.send(NEWLINE + "That character is already playing." + NEWLINE + "Do you wish to disconnect the other session and take control of the character? (y/N)")
 }

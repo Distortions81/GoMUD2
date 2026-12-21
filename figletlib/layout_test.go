@@ -21,7 +21,7 @@ func Test_smush_with_rch_empty_always_returns_lch(t *testing.T) {
 func Test_smush_with_smush_not_set_returns_null(t *testing.T) {
 	lch, rch := '|', '|'
 	if x := smushem(lch, rch, testSettings(0)); x != 0 {
-		t.Errorf("smushem(%q, %q, %v) = %q, want %q", lch, rch, 0, x, 0)
+		t.Errorf("smushem(%q, %q, %v) = %q, want %q", lch, rch, 0, x, rune(0))
 	}
 }
 
